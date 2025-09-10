@@ -1,0 +1,23 @@
+.about{
+    font-family: "Changa", sans-serif;
+}
+
+.about-header{
+    margin-top: 150px;
+}
+
+.about-img{
+    width: 800px;
+}
+
+@media (max-width:774px) {
+    .about-img{
+        width: 500px;
+    }
+}
+
+@media (max-width:472px) {
+    .about-img{
+        width: 300px;
+    }
+}

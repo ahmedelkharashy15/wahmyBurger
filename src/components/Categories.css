@@ -1,0 +1,28 @@
+.cats{
+    font-family: "Changa", sans-serif;
+}
+
+.line{
+    background-color: rgba(255, 0, 0, 0.797);
+    height: 4px;
+    width: 50px;
+    border-radius: 10px;
+}
+
+.card-link{
+    text-decoration: none;
+    font-weight: 500;
+    color: #000;
+}
+
+.card-link:hover{
+    color: rgba(255, 0, 0, 0.797);
+}
+
+.card-link i{
+    transition: 0.4s;
+}
+
+.card-link:hover i{
+    transform: translateX(-50%);
+}

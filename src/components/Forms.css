@@ -1,0 +1,16 @@
+.forms input:focus , .forms textarea:focus{
+    box-shadow: none;
+    outline: 0;
+    border-color: rgb(176, 176, 176);
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.forms textarea{
+    flex-grow: 1;
+    resize: none;
+}
